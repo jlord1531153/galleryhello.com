@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getCollections } from "@/lib/collections";
+import { getCategories, getCollections } from "@/lib/collections";
 import { SITE_URL } from "@/lib/site-config";
 
 // A static export has no server to render this route at request time, so
@@ -25,5 +25,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
   );
 
-  return [...staticRoutes, ...collectionRoutes];
+  const categoryRoutes = getCategories().map(({ key }) => ({ url: `${SITE_URL}/explore/${key}` }));
+  return [...staticRoutes, ...categoryRoutes, ...collectionRoutes];
 }

@@ -430,8 +430,8 @@
         ],
         "totalPhotos": 20,
         "publishedAt": "2026-11-22",
-        "featured": true,
-        "tag": "Featured"
+        "featured": false,
+        "tag": "Preview"
     },
     {
         "id": "15335",
@@ -725,7 +725,7 @@
         "totalPhotos": 30,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12277",
@@ -765,8 +765,8 @@
         ],
         "totalPhotos": 27,
         "publishedAt": "2026-11-18",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "13305",
@@ -799,7 +799,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13316",
@@ -844,7 +844,7 @@
         "totalPhotos": 31,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13321",
@@ -889,7 +889,7 @@
         "totalPhotos": 31,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13331",
@@ -924,7 +924,7 @@
         "totalPhotos": 21,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13629",
@@ -962,7 +962,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13677",
@@ -996,7 +996,7 @@
         "totalPhotos": 20,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14079",
@@ -1063,7 +1063,7 @@
         "totalPhotos": 53,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14228",
@@ -1121,7 +1121,7 @@
         "totalPhotos": 44,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14267",
@@ -1185,7 +1185,7 @@
         "totalPhotos": 50,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14287",
@@ -1235,7 +1235,7 @@
         "totalPhotos": 36,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14624",
@@ -1281,7 +1281,7 @@
         "totalPhotos": 32,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14787",
@@ -1319,8 +1319,8 @@
         ],
         "totalPhotos": 25,
         "publishedAt": "2026-11-21",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "14867",
@@ -1351,7 +1351,7 @@
         "totalPhotos": 17,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15807",
@@ -1415,7 +1415,7 @@
         "totalPhotos": 50,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15854",
@@ -1479,7 +1479,7 @@
         "totalPhotos": 50,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15896",
@@ -1523,7 +1523,7 @@
         "totalPhotos": 30,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -1550,7 +1550,7 @@
         "totalPhotos": 12,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16120",
@@ -1582,7 +1582,7 @@
         "totalPhotos": 18,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "4848",
@@ -1637,7 +1637,7 @@
         "totalPhotos": 41,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "8983",
@@ -1671,7 +1671,7 @@
         "totalPhotos": 20,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "10675",
@@ -1724,7 +1724,7 @@
         "totalPhotos": 39,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "11730",
@@ -1773,7 +1773,7 @@
         "totalPhotos": 35,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12115",
@@ -1797,7 +1797,7 @@
         "totalPhotos": 10,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12312",
@@ -1823,7 +1823,7 @@
         "totalPhotos": 12,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12558",
@@ -1876,7 +1876,7 @@
         "totalPhotos": 39,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12630",
@@ -1921,7 +1921,7 @@
         "totalPhotos": 31,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12857",
@@ -1949,7 +1949,7 @@
         "totalPhotos": 14,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12955",
@@ -1981,7 +1981,7 @@
         "totalPhotos": 18,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13257",
@@ -2013,8 +2013,8 @@
         ],
         "totalPhotos": 19,
         "publishedAt": "2026-11-19",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "13416",
@@ -2050,7 +2050,7 @@
         "totalPhotos": 22,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13423",
@@ -2076,7 +2076,7 @@
         "totalPhotos": 12,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13625",
@@ -2102,8 +2102,8 @@
         ],
         "totalPhotos": 13,
         "publishedAt": "2026-11-17",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "13626",
@@ -2136,7 +2136,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -2252,7 +2252,7 @@
         "totalPhotos": 101,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14074",
@@ -2281,7 +2281,7 @@
         "totalPhotos": 15,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14078",
@@ -2324,7 +2324,7 @@
         "totalPhotos": 29,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -2444,7 +2444,7 @@
         "totalPhotos": 105,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14415",
@@ -2486,7 +2486,7 @@
         "totalPhotos": 28,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14573",
@@ -2583,7 +2583,7 @@
         "totalPhotos": 83,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14670",
@@ -2638,7 +2638,7 @@
         "totalPhotos": 41,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14832",
@@ -2689,7 +2689,7 @@
         "totalPhotos": 37,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14891",
@@ -2724,7 +2724,7 @@
         "totalPhotos": 21,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14905",
@@ -2748,7 +2748,7 @@
         "totalPhotos": 10,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15126",
@@ -2771,7 +2771,7 @@
         "totalPhotos": 9,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15154",
@@ -2821,7 +2821,7 @@
         "totalPhotos": 36,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15264",
@@ -2861,7 +2861,7 @@
         "totalPhotos": 26,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15298",
@@ -2895,7 +2895,7 @@
         "totalPhotos": 20,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -2944,7 +2944,7 @@
         "totalPhotos": 34,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -2978,7 +2978,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15923",
@@ -3011,7 +3011,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15971",
@@ -3051,7 +3051,7 @@
         "totalPhotos": 26,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16049",
@@ -3108,7 +3108,7 @@
         "totalPhotos": 43,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16089",
@@ -3138,7 +3138,7 @@
         "totalPhotos": 16,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16213",
@@ -3171,7 +3171,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16217",
@@ -3238,7 +3238,7 @@
         "totalPhotos": 53,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16235",
@@ -3314,7 +3314,7 @@
         "totalPhotos": 62,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16320",
@@ -3342,7 +3342,7 @@
         "totalPhotos": 14,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "5885",
@@ -3380,7 +3380,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "6399",
@@ -3415,7 +3415,7 @@
         "totalPhotos": 21,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "6506",
@@ -3453,7 +3453,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "7305",
@@ -3494,7 +3494,7 @@
         "totalPhotos": 27,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "7962",
@@ -3530,7 +3530,7 @@
         "totalPhotos": 22,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "8579",
@@ -3575,7 +3575,7 @@
         "totalPhotos": 31,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9229",
@@ -3618,7 +3618,7 @@
         "totalPhotos": 29,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9667",
@@ -3663,7 +3663,7 @@
         "totalPhotos": 31,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9934",
@@ -3691,7 +3691,7 @@
         "totalPhotos": 14,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "11283",
@@ -3729,7 +3729,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "11443",
@@ -3763,7 +3763,7 @@
         "totalPhotos": 20,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -3804,8 +3804,8 @@
         ],
         "totalPhotos": 27,
         "publishedAt": "2026-11-17",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "13315",
@@ -3843,7 +3843,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13646",
@@ -3885,7 +3885,7 @@
         "totalPhotos": 28,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -3918,7 +3918,7 @@
         "totalPhotos": 18,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14361",
@@ -3943,7 +3943,7 @@
         "totalPhotos": 11,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14370",
@@ -3967,7 +3967,7 @@
         "totalPhotos": 10,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14616",
@@ -3996,7 +3996,7 @@
         "totalPhotos": 15,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14790",
@@ -4063,7 +4063,7 @@
         "totalPhotos": 53,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14968",
@@ -4090,7 +4090,7 @@
         "totalPhotos": 13,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15094",
@@ -4122,7 +4122,7 @@
         "totalPhotos": 18,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15137",
@@ -4165,7 +4165,7 @@
         "totalPhotos": 29,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15153",
@@ -4205,7 +4205,7 @@
         "totalPhotos": 26,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15226",
@@ -4246,7 +4246,7 @@
         "totalPhotos": 27,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15342",
@@ -4284,7 +4284,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15385",
@@ -4320,7 +4320,7 @@
         "totalPhotos": 22,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15458",
@@ -4362,7 +4362,7 @@
         "totalPhotos": 28,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15466",
@@ -4394,7 +4394,7 @@
         "totalPhotos": 18,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15770",
@@ -4422,7 +4422,7 @@
         "totalPhotos": 14,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -4472,7 +4472,7 @@
         "totalPhotos": 35,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15939",
@@ -4507,7 +4507,7 @@
         "totalPhotos": 21,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15949",
@@ -4546,7 +4546,7 @@
         "totalPhotos": 25,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -4591,7 +4591,7 @@
         "totalPhotos": 30,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "5099",
@@ -4625,7 +4625,7 @@
         "totalPhotos": 20,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -4662,7 +4662,7 @@
         "totalPhotos": 22,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "8383",
@@ -4715,7 +4715,7 @@
         "totalPhotos": 39,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "8756",
@@ -4762,7 +4762,7 @@
         "totalPhotos": 33,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9053",
@@ -4798,8 +4798,8 @@
         ],
         "totalPhotos": 23,
         "publishedAt": "2026-11-21",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "9097",
@@ -4844,7 +4844,7 @@
         "totalPhotos": 31,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9109",
@@ -4879,7 +4879,7 @@
         "totalPhotos": 21,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "10002",
@@ -4927,7 +4927,7 @@
         "totalPhotos": 34,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "10057",
@@ -4977,7 +4977,7 @@
         "totalPhotos": 36,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "10489",
@@ -5027,7 +5027,7 @@
         "totalPhotos": 36,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -5062,7 +5062,7 @@
         "totalPhotos": 20,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12131",
@@ -5105,7 +5105,7 @@
         "totalPhotos": 29,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12473",
@@ -5149,7 +5149,7 @@
         "totalPhotos": 30,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12490",
@@ -5188,7 +5188,7 @@
         "totalPhotos": 25,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12591",
@@ -5231,8 +5231,8 @@
         ],
         "totalPhotos": 30,
         "publishedAt": "2026-11-22",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "12628",
@@ -5305,7 +5305,7 @@
         "totalPhotos": 59,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12697",
@@ -5355,7 +5355,7 @@
         "totalPhotos": 36,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12856",
@@ -5387,8 +5387,8 @@
         ],
         "totalPhotos": 19,
         "publishedAt": "2026-11-20",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "12857",
@@ -5416,7 +5416,7 @@
         "totalPhotos": 14,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13297",
@@ -5439,7 +5439,7 @@
         "totalPhotos": 9,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13667",
@@ -5465,7 +5465,7 @@
         "totalPhotos": 12,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15177",
@@ -5496,7 +5496,7 @@
         "totalPhotos": 17,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15221",
@@ -5528,7 +5528,7 @@
         "totalPhotos": 18,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15290",
@@ -5561,7 +5561,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15535",
@@ -5604,7 +5604,7 @@
         "totalPhotos": 29,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15693",
@@ -5631,7 +5631,7 @@
         "totalPhotos": 13,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15781",
@@ -5669,7 +5669,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15932",
@@ -5710,7 +5710,7 @@
         "totalPhotos": 27,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16056",
@@ -5743,7 +5743,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16057",
@@ -5780,7 +5780,7 @@
         "totalPhotos": 23,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -5817,7 +5817,7 @@
         "totalPhotos": 22,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16238",
@@ -5869,7 +5869,7 @@
         "totalPhotos": 38,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16239",
@@ -5907,7 +5907,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -5954,7 +5954,7 @@
         "totalPhotos": 32,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16286",
@@ -5997,7 +5997,7 @@
         "totalPhotos": 29,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16342",
@@ -6063,7 +6063,7 @@
         "totalPhotos": 52,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "7349",
@@ -6101,7 +6101,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "8093",
@@ -6141,7 +6141,7 @@
         "totalPhotos": 26,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "8651",
@@ -6191,7 +6191,7 @@
         "totalPhotos": 36,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9089",
@@ -6226,7 +6226,7 @@
         "totalPhotos": 21,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9306",
@@ -6266,7 +6266,7 @@
         "totalPhotos": 26,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9406",
@@ -6304,7 +6304,7 @@
         "totalPhotos": 24,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "9934",
@@ -6332,7 +6332,7 @@
         "totalPhotos": 14,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "12781",
@@ -6388,7 +6388,7 @@
         "totalPhotos": 42,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "13624",
@@ -6433,7 +6433,7 @@
         "totalPhotos": 31,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14140",
@@ -6484,7 +6484,7 @@
         "totalPhotos": 37,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14164",
@@ -6542,7 +6542,7 @@
         "totalPhotos": 44,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14273",
@@ -6573,7 +6573,7 @@
         "totalPhotos": 17,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "14882",
@@ -6606,7 +6606,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15093",
@@ -6635,7 +6635,7 @@
         "totalPhotos": 15,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15157",
@@ -6679,7 +6679,7 @@
         "totalPhotos": 30,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15162",
@@ -6712,7 +6712,7 @@
         "totalPhotos": 19,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15179",
@@ -6741,7 +6741,7 @@
         "totalPhotos": 15,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15206",
@@ -6777,7 +6777,7 @@
         "totalPhotos": 22,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15360",
@@ -6826,7 +6826,7 @@
         "totalPhotos": 35,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15373",
@@ -6910,7 +6910,7 @@
         "totalPhotos": 70,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15406",
@@ -6953,7 +6953,7 @@
         "totalPhotos": 29,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15495",
@@ -6986,8 +6986,8 @@
         ],
         "totalPhotos": 20,
         "publishedAt": "2026-11-16",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "15594",
@@ -7014,7 +7014,7 @@
         "totalPhotos": 13,
         "publishedAt": "2026-11-20",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15601",
@@ -7048,7 +7048,7 @@
         "totalPhotos": 20,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15651",
@@ -7071,7 +7071,7 @@
         "totalPhotos": 9,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "15676",
@@ -7115,7 +7115,7 @@
         "totalPhotos": 30,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16241",
@@ -7159,7 +7159,7 @@
         "totalPhotos": 30,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16273",
@@ -7196,7 +7196,7 @@
         "totalPhotos": 23,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16289",
@@ -7219,7 +7219,7 @@
         "totalPhotos": 9,
         "publishedAt": "2026-11-19",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16300",
@@ -7260,7 +7260,7 @@
         "totalPhotos": 27,
         "publishedAt": "2026-11-16",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
 
     {
@@ -7337,7 +7337,7 @@
         "totalPhotos": 62,
         "publishedAt": "2026-11-21",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16304",
@@ -7383,7 +7383,7 @@
         "totalPhotos": 32,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16305",
@@ -7450,8 +7450,8 @@
         ],
         "totalPhotos": 54,
         "publishedAt": "2026-11-20",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "16312",
@@ -7513,7 +7513,7 @@
         "totalPhotos": 48,
         "publishedAt": "2026-11-18",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16313",
@@ -7554,7 +7554,7 @@
         "totalPhotos": 27,
         "publishedAt": "2026-11-22",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "16314",
@@ -7579,8 +7579,8 @@
         ],
         "totalPhotos": 12,
         "publishedAt": "2026-11-17",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     },
     {
         "id": "16315",
@@ -7628,7 +7628,7 @@
         "totalPhotos": 34,
         "publishedAt": "2026-11-17",
         "featured": false,
-        "tag": ""
+        "tag": "Preview"
     },
     {
         "id": "6153",
@@ -7660,7 +7660,7 @@
         ],
         "totalPhotos": 19,
         "publishedAt": "2026-11-16",
-        "featured": false,
-        "tag": ""
+        "featured": true,
+        "tag": "Featured"
     }
 ]

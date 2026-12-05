@@ -1,8 +1,9 @@
 import { CollectionCard } from "@/components/collection/collection-card";
-import type { Collection } from "@/lib/types";
+import type { CollectionSummary } from "@/lib/types";
 
 interface CollectionGridProps {
-  collections: Collection[];
+  collections: CollectionSummary[];
+  showCategory?: boolean;
   /** Prioritise the first N covers for faster LCP on the home page. */
   priorityCount?: number;
 }
@@ -14,6 +15,7 @@ interface CollectionGridProps {
 export function CollectionGrid({
   collections,
   priorityCount = 0,
+  showCategory = true,
 }: CollectionGridProps) {
   return (
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 lg:gap-5">
@@ -21,6 +23,7 @@ export function CollectionGrid({
         <CollectionCard
           key={collection.slug}
           collection={collection}
+          showCategory={showCategory}
           priority={index < priorityCount}
         />
       ))}

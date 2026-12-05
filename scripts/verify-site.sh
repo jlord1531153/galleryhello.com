@@ -52,9 +52,9 @@ check() {
 check "/" 200
 check "/explore" 200
 for category in $CATEGORIES; do
-  check "/explore?category=${category}" 200
+  check "/explore/${category}" 200
 done
-check "/explore?category=does-not-exist" 200
+check "/explore/does-not-exist" 404
 for slug in $SLUGS; do
   check "/collections/${slug}" 200
 done

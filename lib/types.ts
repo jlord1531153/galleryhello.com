@@ -27,6 +27,11 @@ export interface Collection {
   tag?: "New" | "Featured" | "Preview";
 }
 
+export type CollectionSummary = Pick<
+  Collection,
+  "slug" | "title" | "category" | "coverImage" | "totalPhotos" | "tag"
+>;
+
 /**
  * A category that collections can be filed under.
  *
@@ -41,7 +46,7 @@ export interface Category {
   /** English display name. */
   name: string;
   /**
-   * The unique key for a category — used in `?category=` query parameters
+   * The unique key for a category — used in `/explore/[category]` routes
    * and in each collection's `category` field.
    */
   slug: string;

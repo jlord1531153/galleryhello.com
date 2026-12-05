@@ -1,27 +1,22 @@
-"use client";
-
-import { useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import { ExploreBrowser } from "@/components/explore/explore-browser";
-import { getCategories, getCollections } from "@/lib/collections";
+import { getCollections } from "@/lib/collections";
+import type { Category } from "@/lib/types";
 
-/**
- * Renders the interactive browser.
- *
- * The `?category=` query parameter is read on the client with
- * `useSearchParams`. A server-side `searchParams` prop would make the
- * route dynamic, which a static export cannot do — the query string is
- * only available in the browser.
- */
-export function ExploreContent() {
-  const searchParams = useSearchParams();
-  const rawCategory = searchParams.get("category");
-  const initialCategory = rawCategory ?? "all";
+export function ExploreContent({ category }: { category?: Category }) {
+  const collections = getCollections()
+    .filter((item) => !category || item.category === category.slug)
+    .map(({ slug, title, category, coverImage, totalPhotos, tag }) => ({
+      slug, title, category, coverImage, totalPhotos, tag,
+    }));
 
   return (
-    <ExploreBrowser
-      collections={getCollections()}
-      categories={getCategories()}
-      initialCategory={initialCategory}
-    />
+    <div className="container-page py-8 lg:py-10">
+      <h1 className="font-display text-4xl tracking-tight sm:text-5xl">{category?.name ?? "All collections"}</h1>
+      {category && <p className="mt-3 max-w-prose text-sm leading-relaxed text-muted">{category.description}</p>}
+      <Suspense fallback={<p className="mt-4 text-muted">Loading collections…</p>}>
+        <ExploreBrowser collections={collections} showCategory={!category} />
+      </Suspense>
+    </div>
   );
 }

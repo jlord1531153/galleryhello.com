@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { getCategories } from "@/lib/collections";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -70,7 +71,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <meta name='admaven-placement' content="Bpja7qHn6" />
       </head>
       <body className="flex min-h-full flex-col bg-background text-foreground">
-        <Header />
+        <Header categories={getCategories().map(({ key, label, count }) => ({ key, label, count }))} />
         <main className="flex-1">{children}</main>
         <Footer />
       </body>

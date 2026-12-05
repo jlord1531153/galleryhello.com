@@ -76,8 +76,6 @@ export function getCollectionImagePath(slug: string): string {
   return `${folder}/${getCollectionSetId(slug)}`;
 }
 
-export type SortOption = "newest" | "az";
-
 export function getCollections(): Collection[] {
   return collections;
 }
@@ -166,20 +164,4 @@ export function getRelatedCollections(slug: string, limit = 4): Collection[] {
   );
 
   return [...sameCategory, ...otherCategories].slice(0, limit);
-}
-
-/** Sorts a list of collections according to the requested option. */
-export function sortCollections(
-  list: Collection[],
-  sort: SortOption,
-): Collection[] {
-  const sorted = list.slice();
-
-  if (sort === "az") {
-    sorted.sort((a, b) => a.title.localeCompare(b.title));
-  } else {
-    sorted.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
-  }
-
-  return sorted;
 }
