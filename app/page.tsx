@@ -7,7 +7,6 @@ export default function HomePage() {
   const latest = getLatestCollections();
   const recentlyAdded = latest.filter((collection) => !collection.featured).slice(0, 8);
   const hasFeatured = featured.length > 0;
-
   return (
     <>
       <section className="container-page pt-7 pb-9 sm:pt-10">
