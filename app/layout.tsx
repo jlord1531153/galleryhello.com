@@ -69,6 +69,13 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <meta name='admaven-placement' content="Bpja7qHn6" />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WRJ3T8Q9"></script>
+        <script dangerouslySetInnerHTML={{
+          __html: ` window.dataLayer = window.dataLayer || [];
+                    function gtag(){dataLayer.push(arguments);}
+                    gtag('js', new Date());`}}>
+
+        </script>
       </head>
       <body className="flex min-h-full flex-col bg-background text-foreground">
         <Header categories={getCategories().map(({ key, label, count }) => ({ key, label, count }))} />
